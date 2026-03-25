@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>殷永昌 | NPUST IM - 工作研究專項</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        
+        :root {
+            --primary: #1a1a1a;
+            --accent: #10b981;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #fdfdfd;
+            color: var(--primary);
+            scroll-behavior: smooth;
+        }
+
+        .mono { font-family: 'JetBrains Mono', monospace; }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #eee;
+        }
+
+        .section-tag {
+            display: inline-block;
+            padding: 2px 8px;
+            background: #f3f4f6;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .upload-dashed {
+            background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%23333' stroke-width='2' stroke-dasharray='8%2c 12' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-in { animation: fadeIn 0.6s ease forwards; }
+    </style>
+</head>
+<body>
+
+    <!-- 導覽列 -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 bg-black rounded flex items-center justify-center text-white font-bold text-xs">YC</div>
+                <span class="font-bold tracking-tighter text-lg">YONG CHANG</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-emerald-600 transition-colors">首頁</a>
+                <a href="#stats" class="hover:text-emerald-600 transition-colors">效率指標</a>
+                <a href="#knowledge" class="hover:text-emerald-600 transition-colors">學術知識</a>
+                <a href="#projects" class="hover:text-emerald-600 transition-colors">實驗作品</a>
+                <a href="#submit" class="bg-black text-white px-4 py-2 rounded hover:bg-gray-800 transition-all">繳交作業</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄區塊 -->
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="animate-in">
+                <span class="section-tag">Academic Profile</span>
+                <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+                    工業管理與<br><span class="text-emerald-500">工作研究</span>
+                </h1>
+                <p class="text-gray-500 text-lg mb-8 leading-relaxed">
+                    我是 <span class="text-black font-bold">殷永昌</span>，屏科大工管系學生。本網頁整合了我在「工作研究」課程中的學習心得、實驗成果與自動化作業繳交系統。致力於透過科學管理提升產業競爭力。
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#projects" class="border-b-2 border-black pb-1 font-bold hover:text-emerald-600 hover:border-emerald-600 transition-all">查看實驗紀錄</a>
+                    <span class="text-gray-300">|</span>
+                    <a href="#submit" class="border-b-2 border-black pb-1 font-bold hover:text-emerald-600 hover:border-emerald-600 transition-all">作業上傳</a>
+                </div>
+            </div>
+            <div class="relative animate-in" style="animation-delay: 0.2s;">
+                <div class="absolute inset-0 bg-emerald-100 rounded-3xl -rotate-3 -z-10"></div>
+                <div class="bg-white border-2 border-black rounded-3xl p-8 shadow-2xl">
+                    <div class="flex justify-between items-start mb-10">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=YongChang&backgroundColor=ffffff" class="w-20 h-20 bg-gray-100 rounded-xl border-2 border-black shadow-sm">
+                        <div class="text-right">
+                            <div class="text-xs font-bold text-gray-400 uppercase">Status</div>
+                            <div class="flex items-center text-emerald-500 font-bold"><i class="fas fa-circle text-[8px] mr-2"></i>Active Researching</div>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="p-3 bg-gray-50 rounded-lg border border-gray-100 flex justify-between items-center">
+                            <span class="text-sm font-medium">所屬系所</span>
+                            <span class="text-sm font-bold">NPUST 工管系</span>
+                        </div>
+                        <div class="p-3 bg-gray-50 rounded-lg border border-gray-100 flex justify-between items-center">
+                            <span class="text-sm font-medium">目前修課</span>
+                            <span class="text-sm font-bold">工作研究 (Work Study)</span>
+                        </div>
+                        <div class="p-3 bg-gray-50 rounded-lg border border-gray-100 flex justify-between items-center">
+                            <span class="text-sm font-medium">研究興趣</span>
+                            <span class="text-sm font-bold">Lean / TPM / Ergonomics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 效率儀表板 -->
+    <section id="stats" class="py-20 bg-black text-white overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="mono text-4xl font-bold mb-2">94.2%</div>
+                    <div class="text-xs text-gray-400 uppercase tracking-widest">平均效率提升</div>
+                </div>
+                <div class="text-center">
+                    <div class="mono text-4xl font-bold mb-2">18</div>
+                    <div class="text-xs text-gray-400 uppercase tracking-widest">動素分析項目</div>
+                </div>
+                <div class="text-center">
+                    <div class="mono text-4xl font-bold mb-2">0.85</div>
+                    <div class="text-xs text-gray-400 uppercase tracking-widest">評比係數 (Avg)</div>
+                </div>
+                <div class="text-center">
+                    <div class="mono text-4xl font-bold mb-2">24/7</div>
+                    <div class="text-xs text-gray-400 uppercase tracking-widest">持續優化監測</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 學術知識 -->
+    <section id="knowledge" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div class="max-w-xl">
+                    <span class="section-tag">Core Knowledge</span>
+                    <h2 class="text-4xl font-bold mb-4">工作研究核心理論</h2>
+                    <p class="text-gray-500 italic leading-relaxed">工作研究是工業工程之母，包含「方法研究」與「時間研究」。其目的在於改善工作方法並訂定標準工時。</p>
+                </div>
+                <div class="text-sm font-bold text-emerald-600">Explore Theory <i class="fas fa-external-link-alt ml-1"></i></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 方法研究 -->
+                <div class="p-8 border-2 border-gray-100 rounded-3xl card-hover">
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-layer-group mr-3 text-emerald-500"></i> 方法研究
+                    </h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-gray-300"></i> ECRS 改善原則</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-gray-300"></i> 動作經濟原則</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-gray-300"></i> 18 種動素 (Therbligs)</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-gray-300"></i> 流程程序圖分析</li>
+                    </ul>
+                </div>
+                <!-- 時間研究 -->
+                <div class="p-8 border-2 border-gray-100 rounded-3xl card-hover">
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-stopwatch mr-3 text-emerald-500"></i> 時間研究
+                    </h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-gray-300"></i> 碼錶測時 (Time Study)</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-gray-300"></i> 評比與寬放計算</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-gray-300"></i> 工作抽樣 (Work Sampling)</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-gray-30
